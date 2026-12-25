@@ -6,6 +6,6 @@ Each turn you draw from a tile bag that never runs out, preview a tile on a glow
 
 Live at tile-topia.vercel.app
 
-Latest change. Added a War skin with an army map, trenches, bases, HQs, and marching soldiers. Added West and Bunker skins. Added Meadow fields that score points, with a Biggest Meadow record. Each map now keeps its skin, with heart and strip landmarks, and city towers grow with district size.
+Latest change. 2026-12-24, v2026.12.24. Added stacked floors, painted cities, rail, airports, power and live traffic, and the renderer is faster. Stacking matching tiles now raises them into hills and taller tapered districts.
 
 See CHANGELOG.md for the full history.
